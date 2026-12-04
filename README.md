@@ -54,14 +54,17 @@ Para reproducir localmente, debes añadir `navs.pickle` en la ruta esperada por 
 
 ---
 
-## Estructura sugerida del repositorio
+## Estructura del repositorio
 
+```
 .
-├── FONDO.ipynb
-├── README.md
+├── FONDO.ipynb              # notebook principal
+├── dev/TAREA.ipynb          # versión de desarrollo
 ├── data/
-│   └── daily_universe/
-└── DOCS_CLASE/
-    └── MachineLearning/
-        └── dataset/
-            └── navs.pickle   # (no versionado)
+│   ├── factors/             # factores Fama-French Asia-Pacífico (Kenneth French Data Library)
+│   └── portfolio/           # cartera resultante: fondo_de_fondos.csv
+└── DOCS_CLASE/              # NO incluida: material del Máster MIAX (no se redistribuye)
+    └── MachineLearning/dataset/navs.pickle   # ruta donde el notebook espera los NAVs
+```
+
+El material de clase del máster (notebooks, diapositivas y datasets del curso) no forma parte de este repositorio.
