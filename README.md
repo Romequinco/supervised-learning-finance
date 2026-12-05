@@ -8,7 +8,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebook-F37626?logo=jupyter&logoColor=white)
 ![Estado](https://img.shields.io/badge/estado-entregado-2B6CB0)
 
-Máster MIAX · Machine Learning · Abril 2026<br>
+Máster MIAX · Machine Learning<br>
 Óscar Romero Quincoces
 
 [**Notebook principal**](FONDO.ipynb) · [Cartera resultante (CSV)](data/portfolio/fondo_de_fondos.csv) · [Versión de desarrollo](dev/TAREA.ipynb)
